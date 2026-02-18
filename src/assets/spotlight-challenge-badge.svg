@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b0000"/>
+      <stop offset="0.5" stop-color="#ff1e1e"/>
+      <stop offset="1" stop-color="#b30000"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c78a00"/>
+      <stop offset="0.5" stop-color="#ffcf33"/>
+      <stop offset="1" stop-color="#d59400"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+  <!-- simple “badge” illustration to stand in for the provided PNG -->
+  <g transform="translate(90 140)">
+    <!-- top ribbon -->
+    <path d="M40 60 C120 10, 260 0, 430 30 C560 55, 760 55, 930 30 C1060 10, 1120 30, 1140 60
+             L1140 160 C1120 190, 1060 210, 930 190 C760 165, 560 165, 430 190 C260 220, 120 210, 40 160 Z"
+          fill="url(#red)"/>
+    <!-- shine -->
+    <path d="M90 85 C200 40, 360 40, 520 65 C720 95, 900 90, 1060 60
+             C900 95, 720 115, 520 95 C360 75, 200 75, 90 100 Z"
+          fill="#ffffff" opacity="0.18" filter="url(#soft)"/>
+
+    <text x="600" y="130" text-anchor="middle"
+          font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif"
+          font-size="92" font-weight="900" fill="#ffd45a" stroke="#6b2400" stroke-width="6">
+      CHALLENGE ON
+    </text>
+
+    <text x="1085" y="118" font-size="92">🔥</text>
+
+    <!-- bottom ribbon -->
+    <path d="M160 210 C260 180, 400 170, 560 180 C720 190, 850 190, 1020 175
+             C1100 168, 1140 190, 1145 225
+             L1145 345 C1140 380, 1100 405, 1020 395
+             C850 375, 720 375, 560 390 C400 410, 260 410, 160 380 Z"
+          fill="url(#gold)"/>
+
+    <circle cx="210" cy="278" r="86" fill="#ffcf33" stroke="#b77700" stroke-width="10"/>
+    <text x="210" y="312" text-anchor="middle" font-size="92">🤩</text>
+
+    <text x="700" y="315" text-anchor="middle"
+          font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif"
+          font-size="118" font-weight="900" fill="#14324a" stroke="#6b3f00" stroke-width="6">
+      NO FEE
+    </text>
+  </g>
+</svg>
+
